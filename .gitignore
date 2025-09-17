@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+documents/*
+results/*
+!documents/.gitkeep
+!results/.gitkeep
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/

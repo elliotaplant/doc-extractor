@@ -1,0 +1,20 @@
+What is the fund name?
+What is the target fund size?
+What is the management fee?
+What is the carried interest percentage?
+What are the target industries?
+What is the investment stage focus?
+What is the typical check size?
+What is the target ownership percentage?
+How many portfolio companies are planned?
+What is the fund term?
+What is the investment period?
+What geographic regions does the fund focus on?
+Who are the key partners?
+What is the fund's unique value proposition?
+Does the fund have any notable advisors?
+What is the minimum LP commitment?
+What types of LPs is the fund targeting?
+Has the fund had a first close?
+What is the GP commitment?
+What are the key risks mentioned?
